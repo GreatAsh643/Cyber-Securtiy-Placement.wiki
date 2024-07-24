@@ -1,4 +1,4 @@
-#DNS Protocol in Cisco Packet Tracer
+# DNS Protocol in Cisco Packet Tracer
 
 
 Step 1 : Open Cisco Packet Tracer & Drag 1 PC, 1 Switch & 2 Server To the screen and give connection to them.
